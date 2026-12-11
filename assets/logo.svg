@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>LlamaToggle</title>
+  <defs>
+    <linearGradient id="tile" x2="90%" y2="100%">
+      <stop offset="0" stop-color="#f5eee2"/>
+      <stop offset="1" stop-color="#e7d8c4"/>
+    </linearGradient>
+  </defs>
+  <!-- macOS-style tile -->
+  <path d="M512 100 C715 100 784 105 852 172 C919 240 924 309 924 512 C924 715 919 784 852 852 C784 919 715 924 512 924 C309 924 240 919 172 852 C105 784 100 715 100 512 C100 309 105 240 172 172 C240 105 309 100 512 100 Z" fill="url(#tile)"/>
+  <!-- toggle track -->
+  <rect x="184.4" y="335.2" width="655.2" height="353.6" rx="176.8" fill="#312820"/>
+  <!-- knob with the L cut out -->
+  <path fill="#f5eee2" fill-rule="evenodd" d="M805.8 512 A143 143 0 1 1 519.8 512 A143 143 0 1 1 805.8 512 Z M609.5 432.7 H658.9 V536.7 H723.9 V591.3 H609.5 Z"/>
+</svg>
